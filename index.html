@@ -270,7 +270,7 @@
     </div>
 
     <div class="hero-actions concern-actions reveal">
-      <a href="#access" class="btn btn-primary">ご予約はこちら</a>
+      <a href="#access" class="btn btn-scroll">予約ボタンへ</a>
       <a href="#menu" class="btn btn-outline">メニューを見る</a>
     </div>
   </div>
@@ -472,12 +472,7 @@
 
     <!--
       サロンの写真(カード型・横スクロール):
-      現在の .salon-photo.is-placeholder の3枚は、写真が入るまでの仮の表示です。
-      実際の写真は assets/photos/ などに置き、各カードの
-        <div class="salon-photo is-placeholder" ...> ... </div>
-      を、次の1行に差し替えてください。
-        <img class="salon-photo" src="assets/photos/xxx.jpg" alt="施術ルーム">
-      下の一言(.salon-caption)の文章も、自由に書き換えられます。
+      写真は assets/photos/salon-*.jpg。縦長の写真は figure に is-portrait を付けると、トリミングせず細めのカードで表示されます。
     -->
     <div class="news-carousel reveal">
       <div class="news-carousel-nav" hidden>
@@ -486,22 +481,13 @@
       </div>
       <div class="news-feed" id="salonList" role="region" aria-label="サロンの写真" tabindex="0">
         <figure class="news-card salon-card">
-          <div class="salon-photo is-placeholder" role="img" aria-label="施術ルーム(写真準備中)">
-            <svg class="tile-icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#1c5956" stroke-width="1"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="11" r="2"/><path d="M21 16l-5-5-4 4-3-3-6 6"/></svg>
-          </div>
-          <figcaption class="salon-caption">完全個室の施術ルームで、周りを気にせずゆったりと。</figcaption>
+          <img class="salon-photo" src="assets/photos/salon-room.jpg" alt="施術ルーム" loading="lazy" decoding="async">
+        </figure>
+        <figure class="news-card salon-card is-portrait">
+          <img class="salon-photo" src="assets/photos/salon-lounge.jpg" alt="待合スペース" loading="lazy" decoding="async">
         </figure>
         <figure class="news-card salon-card">
-          <div class="salon-photo is-placeholder" role="img" aria-label="待合スペース(写真準備中)">
-            <svg class="tile-icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#1c5956" stroke-width="1"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="11" r="2"/><path d="M21 16l-5-5-4 4-3-3-6 6"/></svg>
-          </div>
-          <figcaption class="salon-caption">木の香りと柔らかな光に包まれた、くつろぎの待合スペース。</figcaption>
-        </figure>
-        <figure class="news-card salon-card">
-          <div class="salon-photo is-placeholder" role="img" aria-label="受付・待合室(写真準備中)">
-            <svg class="tile-icon" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#1c5956" stroke-width="1"><rect x="3" y="5" width="18" height="14" rx="1"/><circle cx="9" cy="11" r="2"/><path d="M21 16l-5-5-4 4-3-3-6 6"/></svg>
-          </div>
-          <figcaption class="salon-caption">初めての方も安心の、落ち着いた受付・待合室です。</figcaption>
+          <img class="salon-photo" src="assets/photos/salon-reception.jpg" alt="受付・待合室" loading="lazy" decoding="async">
         </figure>
       </div>
     </div>
@@ -541,7 +527,7 @@
         <dt>アクセス</dt>
         <dd>東海道本線 辻堂駅南口 徒歩1分 ＊SAKURAIビルエレベーターを9階で降り右に向い、突き当り右奥の階段で10階までお上がりください</dd>
         <dt>電話</dt>
-        <dd>000-0000-0000</dd>
+        <dd>準備中</dd>
         <dt>営業時間</dt>
         <dd>10:00 - 19:00</dd>
         <dt>定休日</dt>
