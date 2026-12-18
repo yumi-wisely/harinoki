@@ -2245,3 +2245,7 @@ section { position: relative; }
 
 .news-link { display: inline-block; margin-top: 10px; font-size: 14px; letter-spacing: 0.04em; color: var(--teal); text-decoration: underline; text-underline-offset: 4px; }
 .news-link:hover { color: var(--teal-deep); }
+
+/* 美顔鍼ページのヘッダー: ロゴの右に「辻堂　美顔鍼　鍼ノ木」を1行で */
+.brand-main.brand-main-single { font-size: clamp(14px, 1vw + 8px, 18px); letter-spacing: 0.14em; }
+@media (max-width: 720px) { .brand-main.brand-main-single { font-size: 15px; letter-spacing: 0.1em; } }
