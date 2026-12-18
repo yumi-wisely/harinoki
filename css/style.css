@@ -2242,3 +2242,6 @@ section { position: relative; }
 .bg-first-main { font-size: 26px; }
 .bg-price dt, .bg-note, .bg-first-note, .bg-first-label, .bg-local-list span { font-family: var(--font-jp-sans); }
 @media (max-width: 720px) { .bg-first-main { font-size: 25px; } }
+
+.news-link { display: inline-block; margin-top: 10px; font-size: 14px; letter-spacing: 0.04em; color: var(--teal); text-decoration: underline; text-underline-offset: 4px; }
+.news-link:hover { color: var(--teal-deep); }

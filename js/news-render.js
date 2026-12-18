@@ -62,6 +62,11 @@
         String(n.body || '').split('\n').forEach(function (para) {
           if (para) card.appendChild(el('p', 'news-card-text', para));
         });
+        if (n.link) {
+          var more = el('a', 'news-link', n.link.label + ' →');
+          more.href = n.link.href;
+          card.appendChild(more);
+        }
         list.appendChild(card);
       });
       setupCarousel(list);
@@ -97,6 +102,11 @@
         String(n.body || '').split('\n').forEach(function (para) {
           if (para) text.appendChild(el('p', 'news-body', para));
         });
+        if (n.link) {
+          var moreFull = el('a', 'news-link', n.link.label + ' →');
+          moreFull.href = n.link.href;
+          text.appendChild(moreFull);
+        }
         if (n.image) {
           article.classList.add('has-photo');
           wrap.className = 'news-with-photo';
