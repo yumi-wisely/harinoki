@@ -7,6 +7,10 @@
     {
       "source": "/faq",
       "destination": "/faq.html"
+    },
+    {
+      "source": "/royal-harinezumi",
+      "destination": "/royal-harinezumi.html"
     }
   ]
 }
