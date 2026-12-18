@@ -25,11 +25,14 @@
   --ink-soft: #6b675d;       /* secondary text */
   --white: #ffffff;
 
-  /* 全体をコーポレート明朝に統一(LOGOTYPE.JP / SIL OFL 1.1) */
+  /* 主役はコーポレート明朝(LOGOTYPE.JP / SIL OFL 1.1)。見出し・本文はこれ。
+     ところどころ別の書体を混ぜて、メリハリを付ける:
+       --font-en      : 英字・数字(小見出し、料金、番号、日付)… Cormorant Garamond
+       --font-jp-sans : ボタン・表の見出し・ティッカーなど(補助的な文字)… Zen Kaku Gothic New */
   --font-base: 'Corporate Mincho', 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif;
-  --font-en: var(--font-base);
+  --font-en: 'Cormorant Garamond', var(--font-base);
   --font-jp-serif: var(--font-base);
-  --font-jp-sans: var(--font-base);
+  --font-jp-sans: 'Zen Kaku Gothic New', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
 
   --container: 1120px;
   --section-y: clamp(48px, 6vw, 64px);
@@ -47,7 +50,7 @@ section[id] { scroll-margin-top: 112px; }
 
 body {
   margin: 0;
-  font-family: var(--font-jp-sans);
+  font-family: var(--font-base);
   font-size: clamp(14px, 0.4vw + 13px, 16px);
   color: var(--ink);
   background: var(--cream);
@@ -2224,3 +2227,18 @@ section { position: relative; }
   .price-table .plan-link { margin: 2px 0 0; font-size: 12px; }
   .price-table .recommended-cell .badge { margin-bottom: 2px; font-size: 10px; padding: 1px 8px; }
 }
+
+/* 英字・数字は、ふぞろいにならない「ライニング数字」で、少し太めに */
+.eyebrow, .price-table tbody td, .menu-item-price, .bg-num, .bg-flow li::before, .bg-route li::before, .bg-wave h4 span, .ticker-date, .news-date {
+  font-variant-numeric: lining-nums;
+}
+.price-table tbody td, .menu-item-price { font-weight: 600; letter-spacing: 0.02em; }
+.eyebrow { font-weight: 500; letter-spacing: 0.28em; }
+
+/* 美顔鍼ページ: 料金は英字・数字の書体、補助の小さな文字はゴシックで、メリハリを付ける */
+.bg-price dd, .bg-first-price, .bg-first-main { font-family: var(--font-en); font-weight: 600; font-variant-numeric: lining-nums; }
+.bg-price dd { font-size: 26px; }
+.bg-first-price { font-size: 32px; }
+.bg-first-main { font-size: 26px; }
+.bg-price dt, .bg-note, .bg-first-note, .bg-first-label, .bg-local-list span { font-family: var(--font-jp-sans); }
+@media (max-width: 720px) { .bg-first-main { font-size: 25px; } }
